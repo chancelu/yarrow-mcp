@@ -1,0 +1,23 @@
+{
+  "name": "yarrow-mcp-client",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Client configurations, Agent Skill, and runnable verification script for the Yarrow Eastern Metaphysics hosted Streamable HTTP MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/verify.test.mjs",
+    "verify": "node examples/verify-mcp.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chancelu/yarrow-mcp.git"
+  },
+  "homepage": "https://www.yarrow.life/mcp",
+  "bugs": {
+    "url": "https://github.com/chancelu/yarrow-mcp/issues"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "yarrow-metaphysics": {
+      "url": "https://www.yarrow.life/api/mcp"
+    }
+  }
+}

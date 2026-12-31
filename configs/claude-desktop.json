@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "yarrow-metaphysics": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://www.yarrow.life/api/mcp"
+      ]
+    }
+  }
+}

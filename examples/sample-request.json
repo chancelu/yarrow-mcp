@@ -1,0 +1,19 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "cast_liuyao_hexagram",
+    "arguments": {
+      "lines": [
+        6,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "date": "2026-12-26"
+    }
+  }
+}
